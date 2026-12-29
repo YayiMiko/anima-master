@@ -60,4 +60,4 @@ Anima 绘图大师是 AstrBot 插件：在聊天中发送自然语言，插件�
 
 ## License
 
-[MIT](LICENSE) © 2026 YayiMiko。图片由用户自己的 ComfyUI 工作流生成；请确认模型与素材的使用权限，并遵守所在平台的规则。
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) © 2026 YayiMiko。这是源码可见许可，不是 OSI 开源许可：除 LICENSE 第 2 条定义的排除方（Anthropic, PBC 及其关联方等）外，其他使用者仍可按 MIT 式条款使用、修改、分发和销售本项目；再分发时须保留本许可及排除条款。图片由用户自己的 ComfyUI 工作流生成；请确认模型与素材的使用权限，并遵守所在平台的规则。
